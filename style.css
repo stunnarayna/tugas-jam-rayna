@@ -1,0 +1,61 @@
+
+/* Reset dasar dan background */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+
+/* Container utama jam */
+.clock-container {
+  text-align: center;
+  padding: 2rem 4rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Styling untuk bagian Jam */
+#jam {
+  font-size: 5rem;
+  font-weight: bold;
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling untuk bagian Tanggal & Pasaran */
+#tanggal {
+  font-size: 1.5rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+/* Animasi titik dua berkedip */
+.kedip {
+  animation: blink 1s step-start infinite;
+  padding: 0 5px;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 600px) {
+  #jam { font-size: 3rem; }
+  #tanggal { font-size: 1rem; }
+  .clock-container { padding: 1.5rem; }
+}
